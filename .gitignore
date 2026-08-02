@@ -1,0 +1,5 @@
+# Rendered outputs and source videos (large binaries)
+*.mp4
+
+# macOS
+.DS_Store
